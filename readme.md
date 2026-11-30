@@ -4,6 +4,7 @@
 # Muhammad Rutaab Ali 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=rutaabali3.rutaabali3&left_text=visitors&left_color=%23388bff&right_color=%23378bff&logo=github&radius=0&height=27)
 ![followers](https://img.shields.io/github/followers/rutaabali3?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=blue&labelColor=blue&radius=0&height=27)
+[![Rankistan rank badge](https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2Frutaabali3&style=for-the-badge)](https://rankistan.dev/#rutaabali3)
 ### Deep Thinker · Vibe Coder · Web Developer · E-commerce & SEO
 
 I spend my time building **fast, responsive websites** and **e-commerce tools** that actually work. I focus on making sure every line of code helps turn an idea into something people can use.
@@ -15,7 +16,9 @@ I spend my time building **fast, responsive websites** and **e-commerce tools** 
   <a href="https://rutaabali3-portfolio.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-ffb000?style=for-the-badge&logo=googledocs&logoColor=black" alt="Resume" /></a>
 </p>
 
-[![Rankistan rank badge](https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2Frutaabali3&style=for-the-badge)](https://rankistan.dev/#rutaabali3)
+[![committers.top badge](https://user-badge.committers.top/pakistan/rutaabali3.svg)](https://user-badge.committers.top/pakistan/rutaabali3)<br>
+[![committers.top badge](https://user-badge.committers.top/pakistan_public/rutaabali3.svg)](https://user-badge.committers.top/pakistan_public/rutaabali3)<br>
+[![committers.top badge](https://user-badge.committers.top/pakistan_private/rutaabali3.svg)](https://user-badge.committers.top/pakistan_private/rutaabali3)
 
 </div>
 
