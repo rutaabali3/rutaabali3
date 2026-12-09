@@ -97,23 +97,23 @@ My **Tools** and **Tech Stack** section.
 ## GitHub statistics output
 
 <!-- LIVE-GITHUB-TABLES:START -->
-_Live GitHub API snapshot · generated automatically · refreshed 2026-12-08 14:52 UTC_
+_Live GitHub API snapshot · generated automatically · refreshed 2026-12-09 17:18 UTC_
 
 ## Commit activity output
 
 | Metric | Live value | What it represents | Data window | Refresh |
 |:--|--:|:--|:--|:--|
-| Commits in the last 24 hours | **5** | Recent commit activity | Rolling 24 hours | Automatic |
-| Current streak | **101 days** | Consecutive days with commits | GitHub history | Automatic |
-| Most commits in one day | **54** | Highest daily commit total | Current year | Automatic |
-| Longest streak | **101 days** | Longest consecutive run | GitHub history | Automatic |
+| Commits in the last 24 hours | **0** | Recent commit activity | Rolling 24 hours | Automatic |
+| Current streak | **0 days** | Consecutive days with commits | GitHub history | Automatic |
+| Most commits in one day | **47** | Highest daily commit total | Current year | Automatic |
+| Longest streak | **0 days** | Longest consecutive run | GitHub history | Automatic |
 
 ## Contributor statistics output
 
 | Metric | Live value | What it represents | Data basis | Refresh |
 |:--|--:|:--|:--|:--|
 | Public repositories | **52** | Public repositories owned | GitHub profile | Automatic |
-| Followers | **146** | People following this profile | GitHub profile | Automatic |
+| Followers | **147** | People following this profile | GitHub profile | Automatic |
 | Stars | **551** | Stars across public repositories | Repository metadata | Automatic |
 | Forks | **6** | Forks across public repositories | Repository metadata | Automatic |
 
@@ -122,7 +122,7 @@ _Live GitHub API snapshot · generated automatically · refreshed 2026-12-08 14:
 | Language | Repository bytes | Share of detected code | Data basis | Refresh |
 |:--|--:|--:|:--|:--|
 | HTML | 14,548,318 bytes | 35.3%  | Repository language statistics | Automatic |
-| TypeScript | 7,553,919 bytes | 18.3%  | Repository language statistics | Automatic |
+| TypeScript | 7,554,720 bytes | 18.3%  | Repository language statistics | Automatic |
 | CSS | 7,304,291 bytes | 17.7%  | Repository language statistics | Automatic |
 | JavaScript | 6,881,772 bytes | 16.7%  | Repository language statistics | Automatic |
 | PHP | 1,353,050 bytes | 3.3%  | Repository language statistics | Automatic |
@@ -134,11 +134,12 @@ _Live GitHub API snapshot · generated automatically · refreshed 2026-12-08 14:
 
 | Activity detail | Live value | What it represents | Data window | Refresh |
 |:--|--:|:--|:--|:--|
-| Commits this year | **752** | Commits found in 2026 | Calendar year | Automatic |
-| Active days this year | **85** | Days with at least one commit | Calendar year | Automatic |
-| Best day this year | **54 commits** | Highest daily total | Calendar year | Automatic |
-| Public events | **78** | Recent public GitHub events | Latest API window | Automatic |
+| Commits this year | **759** | Commits found in 2026 | Calendar year | Automatic |
+| Active days this year | **86** | Days with at least one commit | Calendar year | Automatic |
+| Best day this year | **47 commits** | Highest daily total | Calendar year | Automatic |
+| Public events | **79** | Recent public GitHub events | Latest API window | Automatic |
 <!-- LIVE-GITHUB-TABLES:END -->
+
 
 
 
