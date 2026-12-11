@@ -97,24 +97,24 @@ My **Tools** and **Tech Stack** section.
 ## GitHub statistics output
 
 <!-- LIVE-GITHUB-TABLES:START -->
-_Live GitHub API snapshot · generated automatically · refreshed 2026-12-10 18:52 UTC_
+_Live GitHub API snapshot · generated automatically · refreshed 2026-12-11 20:03 UTC_
 
 ## Commit activity output
 
 | Metric | Live value | What it represents | Data window | Refresh |
 |:--|--:|:--|:--|:--|
-| Commits in the last 24 hours | **13** | Recent commit activity | Rolling 24 hours | Automatic |
-| Current streak | **104 days** | Consecutive days with commits | GitHub history | Automatic |
-| Most commits in one day | **41** | Highest daily commit total | Current year | Automatic |
-| Longest streak | **104 days** | Longest consecutive run | GitHub history | Automatic |
+| Commits in the last 24 hours | **3** | Recent commit activity | Rolling 24 hours | Automatic |
+| Current streak | **105 days** | Consecutive days with commits | GitHub history | Automatic |
+| Most commits in one day | **47** | Highest daily commit total | Current year | Automatic |
+| Longest streak | **105 days** | Longest consecutive run | GitHub history | Automatic |
 
 ## Contributor statistics output
 
 | Metric | Live value | What it represents | Data basis | Refresh |
 |:--|--:|:--|:--|:--|
 | Public repositories | **50** | Public repositories owned | GitHub profile | Automatic |
-| Followers | **148** | People following this profile | GitHub profile | Automatic |
-| Stars | **551** | Stars across public repositories | Repository metadata | Automatic |
+| Followers | **150** | People following this profile | GitHub profile | Automatic |
+| Stars | **507** | Stars across public repositories | Repository metadata | Automatic |
 | Forks | **6** | Forks across public repositories | Repository metadata | Automatic |
 
 ## Language mix output
@@ -134,11 +134,12 @@ _Live GitHub API snapshot · generated automatically · refreshed 2026-12-10 18:
 
 | Activity detail | Live value | What it represents | Data window | Refresh |
 |:--|--:|:--|:--|:--|
-| Commits this year | **765** | Commits found in 2026 | Calendar year | Automatic |
-| Active days this year | **88** | Days with at least one commit | Calendar year | Automatic |
-| Best day this year | **41 commits** | Highest daily total | Calendar year | Automatic |
-| Public events | **78** | Recent public GitHub events | Latest API window | Automatic |
+| Commits this year | **759** | Commits found in 2026 | Calendar year | Automatic |
+| Active days this year | **89** | Days with at least one commit | Calendar year | Automatic |
+| Best day this year | **47 commits** | Highest daily total | Calendar year | Automatic |
+| Public events | **80** | Recent public GitHub events | Latest API window | Automatic |
 <!-- LIVE-GITHUB-TABLES:END -->
+
 
 
 
