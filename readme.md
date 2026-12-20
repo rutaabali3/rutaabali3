@@ -97,16 +97,16 @@ My **Tools** and **Tech Stack** section.
 ## GitHub statistics output
 
 <!-- LIVE-GITHUB-TABLES:START -->
-_Live GitHub API snapshot · generated automatically · refreshed 2026-12-19 09:37 UTC_
+_Live GitHub API snapshot · generated automatically · refreshed 2026-12-20 09:43 UTC_
 
 ## Commit activity output
 
 | Metric | Live value | What it represents | Data window | Refresh |
 |:--|--:|:--|:--|:--|
-| Commits in the last 24 hours | **1** | Recent commit activity | Rolling 24 hours | Automatic |
-| Current streak | **112 days** | Consecutive days with commits | GitHub history | Automatic |
-| Most commits in one day | **36** | Highest daily commit total | Current year | Automatic |
-| Longest streak | **112 days** | Longest consecutive run | GitHub history | Automatic |
+| Commits in the last 24 hours | **4** | Recent commit activity | Rolling 24 hours | Automatic |
+| Current streak | **114 days** | Consecutive days with commits | GitHub history | Automatic |
+| Most commits in one day | **31** | Highest daily commit total | Current year | Automatic |
+| Longest streak | **114 days** | Longest consecutive run | GitHub history | Automatic |
 
 ## Contributor statistics output
 
@@ -121,10 +121,10 @@ _Live GitHub API snapshot · generated automatically · refreshed 2026-12-19 09:
 
 | Language | Repository bytes | Share of detected code | Data basis | Refresh |
 |:--|--:|--:|:--|:--|
-| HTML | 14,542,556 bytes | 35.4%  | Repository language statistics | Automatic |
-| TypeScript | 7,689,714 bytes | 18.7%  | Repository language statistics | Automatic |
-| CSS | 7,288,424 bytes | 17.7%  | Repository language statistics | Automatic |
-| JavaScript | 6,649,790 bytes | 16.2%  | Repository language statistics | Automatic |
+| HTML | 14,560,297 bytes | 35.3%  | Repository language statistics | Automatic |
+| TypeScript | 7,689,714 bytes | 18.6%  | Repository language statistics | Automatic |
+| CSS | 7,330,011 bytes | 17.8%  | Repository language statistics | Automatic |
+| JavaScript | 6,740,499 bytes | 16.3%  | Repository language statistics | Automatic |
 | PHP | 1,353,050 bytes | 3.3%  | Repository language statistics | Automatic |
 | SCSS | 955,662 bytes | 2.3%  | Repository language statistics | Automatic |
 | Jupyter Notebook | 855,723 bytes | 2.1%  | Repository language statistics | Automatic |
@@ -134,11 +134,12 @@ _Live GitHub API snapshot · generated automatically · refreshed 2026-12-19 09:
 
 | Activity detail | Live value | What it represents | Data window | Refresh |
 |:--|--:|:--|:--|:--|
-| Commits this year | **770** | Commits found in 2026 | Calendar year | Automatic |
-| Active days this year | **96** | Days with at least one commit | Calendar year | Automatic |
-| Best day this year | **36 commits** | Highest daily total | Calendar year | Automatic |
-| Public events | **83** | Recent public GitHub events | Latest API window | Automatic |
+| Commits this year | **775** | Commits found in 2026 | Calendar year | Automatic |
+| Active days this year | **98** | Days with at least one commit | Calendar year | Automatic |
+| Best day this year | **31 commits** | Highest daily total | Calendar year | Automatic |
+| Public events | **84** | Recent public GitHub events | Latest API window | Automatic |
 <!-- LIVE-GITHUB-TABLES:END -->
+
 
 
 
